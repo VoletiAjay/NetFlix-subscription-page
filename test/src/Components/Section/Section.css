@@ -1,0 +1,151 @@
+.toggle-bar{
+  position: relative;
+  display: flex;
+  width: 300px;
+  background: #333;
+  padding: 4px;
+  border-radius: 50px;
+  overflow: hidden;
+  margin: 0px auto;
+
+}
+.slider {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: calc(50% - 5px);
+  height: calc(100% - 10px);
+  background: #000000;
+  border-radius: 50px;
+  transition: left 0.45s ease;
+  
+}
+
+.slider.right {
+  left: 50%;
+}
+
+.toggle-bar button {
+  flex: 1;
+  z-index: 1;
+  border: none;
+  background: transparent;
+  color: white;
+  font-weight: 600;
+  padding: 12px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+}
+.step{
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    margin-top: -42px;
+}
+.title{
+    text-align: left;
+    margin-left:5px;
+}
+.plans {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.plan-card {
+  width: 250px;
+  background: #161616;
+  color: white;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.card-top {
+  background: linear-gradient(135deg, #e50914, #7b1fa2);
+  padding: 20px;
+}
+
+.card-top h2,
+.card-top p {
+  margin: 0;
+}
+
+.card-body {
+  padding: 20px;
+}
+.plans{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  margin-top:40px;
+  flex-wrap:wrap;
+}
+
+.plan-card{
+  width:250px;
+  background:#111;
+  color:white;
+  border-radius:18px;
+  overflow:hidden;
+}
+
+.card-top{
+  padding:20px;
+  text-align:center;
+}
+
+.card-top h2,
+.card-top p{
+  margin:0;
+}
+
+.premium{
+  background:linear-gradient(135deg,#ff003c,#8e24aa);
+}
+
+.standard{
+  background:linear-gradient(135deg,#1e40af,#4338ca);
+}
+
+.basic{
+  background:linear-gradient(135deg,#312e81,#4f46e5);
+}
+
+.card-body{
+  padding:20px;
+}
+
+.card-body h4{
+  text-align:center;
+}
+
+.card-body p{
+  margin:15px 0;
+}
+.plan-card {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.plan-card:hover {
+  transform: scale(1.04);
+}
+
+.plan-card.selected {
+  border: 3px solid white;
+}
+
+.plan-status {
+  margin-top: 30px;
+  text-align: center;
+  color: white;
+}
+
+.plan-status button {
+  padding: 12px 25px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
